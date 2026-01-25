@@ -1,0 +1,5 @@
+{
+  "name": "ToneMaster AI",
+  "description": "A comprehensive AI-powered tone consultant for guitarists to replicate song-specific tones using their own gear profiles.",
+  "requestFramePermissions": []
+}
